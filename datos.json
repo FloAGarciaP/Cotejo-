@@ -1,0 +1,345 @@
+{
+  "colecciones": [
+    {
+      "id": "otono2027",
+      "nombre": "Otoño 2027",
+      "temporada": "Mujer · Otoño-Invierno",
+      "color": "#E55F23",
+      "creada": 1796260500000,
+      "refs": [
+        {
+          "id": "r01",
+          "codigo": "R-01",
+          "titulo": "Sastrería fluida y abrigos de corte limpio",
+          "autoria": "Lemaire (Christophe Lemaire y Sarah-Linh Tran)",
+          "busqueda": "Lemaire fall 2026",
+          "criterios": [
+            "Silueta",
+            "Proporciones"
+          ],
+          "destacados": "Otoño-invierno 2026: abrigos y pantalones de corte preciso con telas fluidas. La colección se presentó como cuadros teatrales en la Ópera Bastilla de París.",
+          "enlace": "https://numero.com/en/fashion/fashion-week-en/winter-essentials-can-be-found-at-lemaire/",
+          "notas": "Fotos de dos looks de la colección, enviadas por el equipo.",
+          "paleta": [
+            {
+              "hex": "#1E1C1C",
+              "nombre": "Gris carbón del abrigo"
+            },
+            {
+              "hex": "#493939",
+              "nombre": "Café del tejido"
+            }
+          ],
+          "plataforma": "Revista o reseña",
+          "prendas": "Abrigo Andes",
+          "tipo": "AI",
+          "toma": [
+            "Forma",
+            "Concepto"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [
+            "fotos/otono2027-r-01-1.jpg",
+            "fotos/otono2027-r-01-2.jpg"
+          ],
+          "creado": 1796260500001,
+          "editado": 1796260500001
+        },
+        {
+          "id": "r02",
+          "codigo": "R-02",
+          "titulo": "Abrigos protagonistas con plumas, flecos y plisados",
+          "autoria": "Bottega Veneta (Louise Trotter)",
+          "busqueda": "Bottega Veneta fall 2026 coats",
+          "criterios": [
+            "Ornamentación",
+            "Materialidad",
+            "Silueta"
+          ],
+          "destacados": "Segunda colección de Louise Trotter: parte con sastrería sobria y termina en abrigos con plumas, flecos, plisado arquitectónico y cuero exagerado.",
+          "enlace": "https://www.purseblog.com/bottega-veneta/statement-coats-and-classic-intrecciato-ruled-the-runway-at-bottega-veneta-fall-2026/",
+          "notas": "Foto enviada por el equipo: abrigo de cuero voluminoso con capucha y bolso de intrecciato.",
+          "paleta": [
+            {
+              "hex": "#484535",
+              "nombre": "Verde oliva del cuero"
+            },
+            {
+              "hex": "#A20208",
+              "nombre": "Rojo del escenario"
+            }
+          ],
+          "plataforma": "Revista o reseña",
+          "prendas": "Abrigo Andes",
+          "tipo": "AI",
+          "toma": [
+            "Forma",
+            "Detalle",
+            "Técnica"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [
+            "fotos/otono2027-r-02-1.jpg"
+          ],
+          "creado": 1796260500002,
+          "editado": 1796260500002
+        },
+        {
+          "id": "r03",
+          "codigo": "R-03",
+          "titulo": "Sastrería suavizada: blazer escultórico, cuadrillé y tartán traslúcido",
+          "autoria": "Nanushka (Sandra Sandor)",
+          "busqueda": "Nanushka fall 2026",
+          "criterios": [
+            "Componentes",
+            "Estampado y gráfica"
+          ],
+          "destacados": "Toma la sastrería clásica y la afloja: blazer de hombro marcado con faldón en punta, camisa de cuadrillé con espalda abierta y tartán traslúcido en volumen oversize.",
+          "enlace": "https://www.vogue.com/fashion-shows/fall-2026-ready-to-wear/nanushka",
+          "notas": "Fotos enviadas por el equipo: blazer de cintura marcada con faldón en punta y pantalón globo rojo; camisa de cuadrillé con espalda abierta y cierre; conjunto de tartán traslúcido oversize con riñonera de gamuza.",
+          "paleta": [
+            {
+              "hex": "#1C1B14",
+              "nombre": "Café chocolate del blazer"
+            },
+            {
+              "hex": "#890105",
+              "nombre": "Rojo del pantalón globo"
+            },
+            {
+              "hex": "#3B3B42",
+              "nombre": "Gris pizarra del cuadrillé"
+            },
+            {
+              "hex": "#5B534D",
+              "nombre": "Topo del tartán traslúcido"
+            }
+          ],
+          "plataforma": "Vogue Runway",
+          "prendas": "Blazer, Camisa, Pantalón",
+          "tipo": "AI",
+          "toma": [
+            "Concepto",
+            "Detalle"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [
+            "fotos/otono2027-r-03-1.jpg",
+            "fotos/otono2027-r-03-2.jpg",
+            "fotos/otono2027-r-03-3.jpg"
+          ],
+          "creado": 1796260500003,
+          "editado": 1796260500003
+        },
+        {
+          "id": "r04",
+          "codigo": "R-04",
+          "titulo": "Abrigo de invierno suave: pelo sintético y acolchado liviano",
+          "autoria": "Apparis · Another Tomorrow (según etiquetas visibles)",
+          "busqueda": "faux fur coat camel · padded shirt jacket",
+          "criterios": [
+            "Materialidad",
+            "Silueta"
+          ],
+          "destacados": "Dos maneras de abrigar sin estructura rígida: pelo sintético camel cortado en paneles horizontales y chaqueta-camisa acolchada negra. Ambas son tipologías comunes en la temporada; sirven como fuente de tendencia si un abrigo propio se parece.",
+          "enlace": "https://www.marieclaire.com/fashion/fall-fashion/fall-2026-fashion-trends/",
+          "notas": "Fotos enviadas por el equipo (fotos de producto, fondo blanco): abrigo largo de pelo sintético camel por paneles horizontales con cuello chal; chaqueta-camisa acolchada negra de nylon satinado con botones.",
+          "paleta": [
+            {
+              "hex": "#9F764F",
+              "nombre": "Camel del pelo sintético"
+            },
+            {
+              "hex": "#8A6542",
+              "nombre": "Tostado de las sombras del pelo"
+            },
+            {
+              "hex": "#302E31",
+              "nombre": "Negro satinado del acolchado"
+            }
+          ],
+          "plataforma": "Revista o reseña",
+          "prendas": "Abrigo, Chaqueta",
+          "tipo": "T",
+          "toma": [
+            "Técnica",
+            "Color"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [
+            "fotos/otono2027-r-04-1.jpg",
+            "fotos/otono2027-r-04-2.jpg"
+          ],
+          "creado": 1796260500004,
+          "editado": 1796260500004
+        },
+        {
+          "id": "r05",
+          "codigo": "R-05",
+          "titulo": "Flores y broches XL: textura que se suma a la prenda",
+          "autoria": "Varias marcas",
+          "busqueda": "fall winter 2026 runway trends texture",
+          "criterios": [
+            "Materialidad",
+            "Acabados"
+          ],
+          "destacados": "Flores de plumas, rosetas con cinta y crisantemos de gran escala aplicados sobre abrigos, vestidos y tejidos. La textura llega como añadido, no solo como tela. Es una tendencia vista en varias pasarelas, así que sirve como fuente común documentada.",
+          "enlace": "https://coveteur.com/fall-winter-2026-runway-trends",
+          "notas": "Foto enviada por el equipo: collage de pasarela con flores y broches de gran escala sobre la prenda (flor de plumas rosa en vestido calado, rosa naranja en chaqueta negra, roseta con cinta sobre abrigo de cuero con borrego, crisantemo blanco sobre cárdigan y vestido de tweed).",
+          "paleta": [
+            {
+              "hex": "#3A372F",
+              "nombre": "Café del cuero envejecido"
+            },
+            {
+              "hex": "#B5A684",
+              "nombre": "Crudo del borrego"
+            },
+            {
+              "hex": "#E0BAA3",
+              "nombre": "Rosa de la flor de plumas"
+            },
+            {
+              "hex": "#543638",
+              "nombre": "Burdeo del tweed"
+            },
+            {
+              "hex": "#BA6035",
+              "nombre": "Naranja del broche"
+            }
+          ],
+          "plataforma": "Revista o reseña",
+          "prendas": "Abrigo, Vestido, Cárdigan, Accesorios",
+          "tipo": "T",
+          "toma": [
+            "Técnica",
+            "Concepto"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [
+            "fotos/otono2027-r-05-1.jpg"
+          ],
+          "creado": 1796260500005,
+          "editado": 1796260500005
+        },
+        {
+          "id": "r06",
+          "codigo": "R-06",
+          "titulo": "TRASH TWEED",
+          "autoria": "Amanda Yankovic",
+          "busqueda": "indumentaria textil",
+          "criterios": [
+            "Materialidad",
+            "Construcción interna"
+          ],
+          "destacados": "Proyecto chileno de moda y textil (2025), indexado en Referencioteca. Revisar en su portafolio qué técnica usa antes de definir qué se toma.",
+          "enlace": "https://amandayankovic.myportfolio.com/copia-de-sevali-collection-07",
+          "notas": "Foto enviada por el equipo: minifalda y chaqueta de tweed blanco y negro deshilachado con flecos largos, y detalle de broche de pedrería. La etiqueta dice «SEVALI PARIS · Upcycled Couture» y el enlace del portafolio es «copia-de-sevali-collection-07»: confirmar el rol de Amanda Yankovic en esa colección (autora, diseñadora para Sevali, colaboración) antes de cerrar la atribución. Diseño local: prioridad alta en el rastreo del CP2.",
+          "paleta": [
+            {
+              "hex": "#BBAFA9",
+              "nombre": "Blanco hueso del tweed"
+            },
+            {
+              "hex": "#1E1E22",
+              "nombre": "Negro de la trama"
+            },
+            {
+              "hex": "#B8B9BC",
+              "nombre": "Plata de la pedrería"
+            }
+          ],
+          "plataforma": "Referencioteca",
+          "prendas": "Chaqueta Leñera",
+          "tipo": "AI",
+          "toma": [
+            "Técnica",
+            "Concepto"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [
+            "fotos/otono2027-r-06-1.jpg"
+          ],
+          "creado": 1796260500006,
+          "editado": 1796260500006
+        },
+        {
+          "id": "r07",
+          "codigo": "R-07",
+          "titulo": "Traje Velour Negro",
+          "autoria": "Luz María Hurtado",
+          "busqueda": "indumentaria textil",
+          "criterios": [
+            "Silueta",
+            "Materialidad"
+          ],
+          "destacados": "Traje de terciopelo negro de una diseñadora y fundadora chilena (2025). Está a la venta en su tienda.",
+          "enlace": "https://luzhurtado.cl/products/traje-avignon-negro",
+          "notas": "",
+          "paleta": [
+            {
+              "hex": "#1B1B1F",
+              "nombre": "Negro velour"
+            }
+          ],
+          "plataforma": "Referencioteca",
+          "prendas": "Traje Velo",
+          "tipo": "AI",
+          "toma": [
+            "Forma",
+            "Color"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [],
+          "creado": 1796260500007,
+          "editado": 1796260500007
+        },
+        {
+          "id": "r09",
+          "codigo": "R-09",
+          "titulo": "Retorno",
+          "autoria": "Catalina Uribe",
+          "busqueda": "moda textil",
+          "criterios": [
+            "Presentación y campaña",
+            "Ornamentación"
+          ],
+          "destacados": "Editorial de moda chilena (2025) para Schön! Magazine. Dirección creativa: Andrés Miquel, Catalina Uribe y Fernanda Gutiérrez. Vestido hecho de piezas tipo parche, con una etiqueta numerada como accesorio.",
+          "enlace": "https://www.referencioteca.cl/?mode=explore&project=8",
+          "notas": "Destacado de Referencioteca (R001). Foto enviada por el equipo: vestido y gorro armados con etiquetas de marcas recuperadas, cosidas como retazos, con un tag «03» colgando de la mano. Ojo para el cotejo: las etiquetas reproducen logos de marcas de terceros como material, no como diseño propio.",
+          "paleta": [
+            {
+              "hex": "#5997B1",
+              "nombre": "Azul del fondo teñido"
+            },
+            {
+              "hex": "#1F2330",
+              "nombre": "Azul marino de las etiquetas"
+            },
+            {
+              "hex": "#EDEAE3",
+              "nombre": "Blanco de las etiquetas y zapatillas"
+            },
+            {
+              "hex": "#B07A45",
+              "nombre": "Ocre de las etiquetas tejidas"
+            }
+          ],
+          "plataforma": "Referencioteca",
+          "prendas": "Vestido Retazo",
+          "tipo": "AI",
+          "toma": [
+            "Concepto",
+            "Detalle"
+          ],
+          "fecha": "2026-12-02",
+          "fotos": [
+            "fotos/otono2027-r-09-1.jpg"
+          ],
+          "creado": 1796260500009,
+          "editado": 1796260500009
+        }
+      ]
+    }
+  ]
+}
