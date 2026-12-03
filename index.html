@@ -180,6 +180,141 @@ body.dragging::after{content:"Suelta la imagen para registrar un referente";posi
 @media(max-width:860px){.cbody{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.ctext p{display:none}.slide{grid-template-columns:minmax(0,1fr)}.gal .ty{min-height:40vh}.index{display:none}.tipos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.sec{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr);gap:2px}.prow{grid-template-columns:44px 100px minmax(0,1fr) 44px}.navr .hide-s{display:none}.tab{min-width:0;padding:10px 16px;font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ---------- Mesa de Cotejo híbrida ---------- */
+.mesa{padding:28px max(3vw,16px) 120px}
+.mintro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:start}
+.mintro h2{font:300 clamp(48px,7vw,104px)/.88 var(--serif);letter-spacing:-.04em;margin:0 0 18px}
+.mintro p{margin:0 0 12px;max-width:60ch}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0 6px;counter-reset:f}
+.flow div{border-radius:18px;padding:14px;min-height:170px;display:flex;flex-direction:column;gap:6px;background:var(--bg);color:var(--fg)}
+.flow b{font:400 15px/1.1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.flow strong{font:300 46px/1 var(--serif);margin-top:auto}
+.flow span{font-size:14px;line-height:1.35}
+.mform{border:1px solid var(--rule);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.mform h3{font:400 30px/1 var(--serif);margin:0 0 10px}
+.prow2{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1fr) 40px;gap:8px;align-items:end;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--rule) 25%,transparent)}
+.prow2 input,.prow2 select{border:0;border-bottom:1px solid var(--rule);background:none;padding:8px 0;min-height:44px;width:100%;font-size:15px}
+.prow2 label{font-size:12px;color:var(--mut);display:block}
+.prow2 button{width:40px;height:40px;border-radius:50%;border:1px solid var(--rule);background:none}
+.mhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
+.mhead h2{font:400 clamp(30px,3.4vw,46px)/1 var(--serif);margin:0 18px 0 0;letter-spacing:-.02em}
+.mgrid{display:grid;grid-template-columns:minmax(250px,300px) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
+.ingreso{position:sticky;top:14px;border-radius:26px;background:var(--ink);color:var(--paper);padding:20px;display:flex;flex-direction:column;gap:12px}
+.ingreso h3{font:400 28px/1 var(--serif);margin:0}
+.ingreso p{margin:0;font-size:14px;opacity:.8}
+.qr{background:#fff;border-radius:16px;padding:10px;aspect-ratio:1;display:grid;place-items:center;color:#1B1B1F;font-size:13px;text-align:center}
+.qr svg{display:block;width:100%;height:auto}
+.ingreso button,.ingreso summary{border:1px solid currentColor;background:none;border-radius:999px;padding:10px 14px;color:inherit;text-align:left;cursor:pointer;list-style:none;font-size:15px}
+.ingreso summary::-webkit-details-marker{display:none}
+.ingreso .go{text-align:center}
+.ingreso textarea{width:100%;min-height:110px;border-radius:12px;border:1px solid currentColor;background:none;padding:10px;font:13px/1.4 ui-monospace,Menlo,monospace;margin-top:8px}
+.ptabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.ptabs .tg{font-size:14px;padding:6px 14px}
+.sema{border-radius:26px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px clamp(18px,3vw,40px);align-items:end;background:var(--bg);color:var(--fg);transition:background .5s}
+.sema strong{font:300 clamp(96px,13vw,200px)/.78 var(--serif);letter-spacing:-.06em}
+.sema strong small{font-size:.35em;letter-spacing:0}
+.sema h3{font:400 clamp(36px,4.4vw,64px)/.95 var(--serif);margin:0;letter-spacing:-.02em}
+.sema p{margin:8px 0 0;font-size:15px;opacity:.9}
+.sema .who{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;border-bottom:1px solid currentColor;padding-bottom:10px;margin-bottom:14px;opacity:.9}
+.sema .who button{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.msec{padding:26px 0 0}
+.msec>h4{font:400 26px/1.1 var(--serif);margin:0 0 4px;display:flex;align-items:baseline;gap:12px}
+.msec>h4 i{font:500 13px/1 var(--sans);font-style:normal;color:var(--or);letter-spacing:.1em;text-transform:uppercase}
+.msec>p{margin:0 0 14px;color:var(--mut);font-size:14px;max-width:70ch}
+.stk{display:flex;flex-wrap:wrap;gap:12px}
+.stk div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--mut)}
+.stk span{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;font:400 20px/1 var(--serif);background:var(--bg);color:var(--fg);position:relative}
+.stk span.vt::after{content:"veto";position:absolute;bottom:-4px;right:-8px;background:var(--ink);color:var(--paper);font:600 10px/1 var(--sans);padding:3px 5px;border-radius:999px}
+.mxw{overflow-x:auto}
+.mx{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.mx th{font-weight:500;color:var(--mut);font-size:12px;padding:6px 3px;text-align:center;white-space:nowrap}
+.mx td{border-top:1px solid color-mix(in srgb,var(--rule) 22%,transparent);padding:5px 3px;text-align:center}
+.mx td.n{text-align:left;white-space:nowrap;padding-right:10px}
+.mx td.n i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;background:var(--lv);vertical-align:0}
+.mx .v{width:30px;height:30px;border-radius:8px;display:inline-grid;place-items:center;font-weight:600;font-size:13px}
+.mx .v0{border:1px solid color-mix(in srgb,var(--rule) 35%,transparent);color:var(--mut)}
+.mx .v1{background:#EFAD53;color:#1B1B1F}.mx .v2{background:#E55F23;color:#fff}
+.mx .vD{box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--ink)}
+.mx tr.dis td{background:color-mix(in srgb,var(--or) 11%,transparent)}
+.mx .chip{font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--or);color:#fff;white-space:nowrap}
+.mleg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--mut);margin-top:10px;align-items:center}
+.mleg .v{width:20px;height:20px;border-radius:6px;display:inline-grid;place-items:center;font-size:11px;font-weight:600;margin-right:4px}
+.back{display:flex;gap:12px;flex-wrap:wrap}
+.tcard{width:132px;min-height:176px;border-radius:12px;border:1.5px dashed var(--rule);background:var(--paper);overflow:hidden;display:flex;flex-direction:column;animation:deal .5s backwards;animation-delay:calc(var(--i)*70ms)}
+.tcard i{display:flex;justify-content:space-between;padding:5px 9px;font:600 11px/1.2 var(--sans);font-style:normal;background:var(--lv);color:var(--lf)}
+.tcard b{font:300 60px/1 var(--serif);padding:8px 10px 0;letter-spacing:-.04em}
+.tcard span{padding:2px 10px 10px;font-size:14px;line-height:1.2}
+.tcard small{padding:0 10px 10px;margin-top:auto;font-size:12px;color:var(--mut)}
+@keyframes deal{from{opacity:0;transform:translateY(18px) rotate(-3deg)}}
+.rbars{display:flex;flex-direction:column;gap:6px;max-width:560px}
+.rbars div{display:grid;grid-template-columns:100px minmax(0,1fr) 30px;gap:10px;align-items:center;font-size:14px}
+.rbars em{display:block;height:14px;border-radius:999px;background:var(--or);font-style:normal;min-width:2px;transition:width .5s}
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.quotes p{margin:0;border-left:3px solid var(--or);padding:4px 12px;font:italic 300 18px/1.3 var(--serif)}
+.quotes p small{display:block;font:12px/1.4 var(--sans);color:var(--mut);margin-top:4px}
+.verd{border:1.5px solid var(--ink);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.semopts{display:flex;gap:8px;flex-wrap:wrap}
+.semopts label{cursor:pointer;border-radius:999px;padding:10px 18px;background:var(--bg);color:var(--fg);opacity:.45;font-weight:500}
+.semopts label:has(input:checked){opacity:1;box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--bg)}
+.semopts input{position:absolute;opacity:0;pointer-events:none}
+.vlist{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.vlist span{border:1px solid var(--rule);border-radius:999px;padding:3px 4px 3px 10px;display:inline-flex;gap:6px;align-items:center}
+.vlist button{border:0;background:var(--paper2);border-radius:50%;width:22px;height:22px;line-height:1;padding:0}
+.mwait{border:1.5px dashed var(--rule);border-radius:26px;padding:clamp(24px,5vw,60px);font:300 clamp(24px,2.6vw,36px)/1.2 var(--serif)}
+.mwait small{display:block;font:15px/1.5 var(--sans);color:var(--mut);margin-top:12px}
+.over{position:fixed;inset:0;z-index:40;background:var(--ink);color:var(--paper);display:none;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center}
+.over.on{display:flex}
+.over h2{font:300 clamp(40px,6vw,90px)/.9 var(--serif);margin:0;letter-spacing:-.03em}
+.over .qr{width:min(62vh,82vw)}
+.over .x{position:absolute;top:16px;right:16px;border:1px solid currentColor;background:none;color:inherit;border-radius:999px;height:44px;padding:0 18px}
+.over .big{font:300 clamp(28px,3vw,44px)/1 var(--serif)}
+#scanV{width:min(560px,90vw);aspect-ratio:4/3;object-fit:cover;border-radius:22px;background:#000;transform:scaleX(-1)}
+#scanV.back{transform:none}
+.scanbox{position:relative}
+.scanbox::after{content:"";position:absolute;inset:14%;border:3px solid var(--or);border-radius:18px;pointer-events:none}
+.scanbox.ok::after{border-color:#4E6C2F;background:color-mix(in srgb,#4E6C2F 30%,transparent)}
+#scanLog{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:640px}
+#scanLog span{border:1px solid currentColor;border-radius:999px;padding:4px 10px;font-size:13px}
+@media(max-width:960px){.mgrid,.mintro{grid-template-columns:minmax(0,1fr)}.ingreso{position:static}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.prow2{grid-template-columns:minmax(0,1fr) 40px}.prow2>div{grid-column:1/-1}.prow2>button{grid-column:2;grid-row:1}}
+
+/* ---------- voto en el celu ---------- */
+body.votomode .navr{display:none}
+.voto{max-width:620px;margin:0 auto;padding:0 16px 150px}
+.voto h1{font:300 clamp(54px,15vw,84px)/.86 var(--serif);letter-spacing:-.04em;margin:6px 0 10px}
+.vmeta{color:var(--mut);font-size:15px;margin:0 0 14px}
+.vmeta b{color:var(--ink);font-weight:500}
+.vcard{border-radius:18px;background:var(--bl);color:#1B1B1F;padding:14px 16px;font-size:15px;margin:10px 0}
+.vcard b{font-weight:600}
+.vroles{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.vpars{display:flex;gap:6px;overflow-x:auto;padding:12px 0;position:sticky;top:0;background:var(--paper);z-index:3;scrollbar-width:none}
+.vpars .tg{flex:none;font-size:14px;padding:8px 14px}
+.vpars .tg.sent::after{content:" ✓"}
+.band{border-radius:14px 14px 0 0;padding:9px 14px;font:600 12px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-top:22px;background:var(--lv);color:var(--lf);display:flex;justify-content:space-between}
+.cr{border:1px solid var(--rule);border-top:0;padding:14px;display:grid;gap:10px;scroll-margin-top:70px}
+.cr:last-child{border-radius:0 0 14px 14px}
+.cr.done{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+.cr h3{margin:0;font:400 23px/1.1 var(--serif);display:flex;gap:10px;align-items:baseline}
+.cr h3 span{font:300 30px/1 var(--serif);color:var(--or);min-width:1.4em}
+.cr p{margin:0;font-size:14px;color:var(--mut);line-height:1.35}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg button{min-height:50px;border-radius:12px;border:1px solid var(--rule);background:none;font-size:14px;line-height:1.1;padding:4px}
+.seg button b{display:block;font:400 20px/1 var(--serif)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.seg.d button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+.seg button:disabled{opacity:.25}
+.vend{margin-top:26px;border-top:1.5px dotted var(--or);padding-top:20px}
+.vend h2{font:400 30px/1 var(--serif);color:var(--or);margin:0 0 12px}
+.vend textarea{width:100%;border:0;border-bottom:1px solid var(--rule);background:none;min-height:70px;font-size:17px;padding:8px 0}
+.vfoot{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--paper);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;z-index:6}
+.vfoot .dot{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font:600 12px/1 var(--sans);background:var(--bg);color:var(--fg);transition:background .4s}
+.vfoot .tx{flex:1;font-size:14px;line-height:1.25}
+.vfoot .go{flex:none}
+.vfoot .go:disabled{opacity:.4}
+.qrov .qr{width:min(78vw,420px)}
+.qrov .code{font:12px/1.4 ui-monospace,Menlo,monospace;opacity:.6;word-break:break-all;max-width:420px}
+.qrov .row2{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.qrov .row2 button{border:1px solid currentColor;background:none;color:inherit;border-radius:999px;padding:10px 16px}
+
 </style>
 </head>
 <body>
@@ -200,15 +335,21 @@ body.dragging::after{content:"Suelta la imagen para registrar un referente";posi
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" id="tDeck" aria-selected="true">Recorrido</button>
     <button class="tab" role="tab" id="tArch" aria-selected="false">Archivo</button>
+    <button class="tab" role="tab" id="tMesa" aria-selected="false">Mesa</button>
     <button class="tab add" id="tAdd">+ Agregar referente</button>
   </div>
   <section class="shelf">
     <div id="deck" class="deck"></div>
     <div id="arch" class="hide"><div class="filt" id="filt"></div><div class="cells" id="cells"></div></div>
+    <div id="mesa" class="mesa hide"></div>
   </section>
   <nav class="index" id="index" aria-label="Índice de referentes"></nav>
 </main>
 
+<main id="vVoto" class="hide"></main>
+<div class="over" id="proj"><button class="x" id="projX">Cerrar</button><p class="big" id="projT"></p><div class="qr" id="projQr"></div><h2>Escanea para votar</h2><p style="opacity:.8;margin:0">Después de la ronda de tarjetas. En silencio. Tu voto es anónimo.</p></div>
+<div class="over" id="scan"><button class="x" id="scanX">Terminar</button><h2>Recibir votos</h2><div class="scanbox"><video id="scanV" playsinline muted></video></div><p class="big" id="scanMsg"></p><div id="scanLog"></div></div>
+<div class="over qrov" id="myq"></div>
 <div class="viewer" id="viewer" aria-hidden="true">
   <div class="vbar"><button id="vClose">Cerrar</button><span class="ctr" id="vCtr"></span><div class="grp"><button id="vPrev" aria-label="Referente anterior">←</button><button id="vNext" aria-label="Referente siguiente">→</button></div></div>
   <div class="track" id="track"></div>
@@ -218,7 +359,7 @@ body.dragging::after{content:"Suelta la imagen para registrar un referente";posi
 <input type="file" id="file" accept="image/*" multiple hidden>
 <div class="reg" id="pub" aria-hidden="true"><div class="sheet"><div class="shtop"><span style="color:var(--mut)">Publicar en GitHub</span><button type="button" class="x" id="pubX">Cerrar</button></div>
 <h1>Publicar cambios</h1><p class="sub">Los cambios que haces aquí quedan guardados en este navegador. Para que todos los vean, súbelos al repositorio.</p>
-<div class="sec"><div class="num">01</div><div><h2>Descarga los datos</h2><p>Descarga <b>datos.json</b>. Reemplaza el archivo del mismo nombre en el repositorio.</p><div class="cta"><button class="go" style="border:0" id="dlJson">Descargar datos.json</button></div></div></div>
+<div class="sec"><div class="num">01</div><div><h2>Descarga los datos</h2><p>Descarga <b>datos.json</b>. Reemplaza el archivo del mismo nombre en el repositorio.</p><label style="display:flex;gap:8px;align-items:flex-start;margin:0 0 14px;font-size:15px"><input type="checkbox" id="incMesa" checked style="margin-top:5px"> <span>Incluir las Mesas de Cotejo (votos anónimos y veredictos). Desmárcalo si el repositorio es público y la colección aún no se lanza.</span></label><div class="cta"><button class="go" style="border:0" id="dlJson">Descargar datos.json</button></div></div></div>
 <div class="sec"><div class="num">02</div><div><h2>Descarga las fotos nuevas</h2><p id="fotoInfo"></p><div class="cta" id="fotoBtns"></div></div></div>
 <div class="sec"><div class="num">03</div><div><h2>Súbelos a GitHub</h2><ol style="margin:0;padding-left:20px;line-height:1.7"><li>En el repositorio, abre la carpeta <b>fotos</b> y usa <b>Add file → Upload files</b> para subir las fotos nuevas.</li><li>Vuelve a la raíz y sube <b>datos.json</b> con el mismo método: GitHub lo reemplaza.</li><li>Escribe un mensaje como “Nuevos referentes Otoño 2027” y pulsa <b>Commit changes</b>.</li><li>En uno o dos minutos la página publicada se actualiza para todos.</li></ol></div></div>
 <div class="sec"><div class="num">04</div><div><h2>Cuando ya esté publicado</h2><p>Borra el borrador de este navegador para volver a leer lo que está en GitHub.</p><div class="cta"><button class="dbtn" id="clearDraft">Borrar borrador local</button></div><div class="confirm" id="clearC"><span>¿Borrar los cambios no publicados de este navegador?</span><button class="dbtn" id="clearOk" style="color:var(--rd)">Borrar</button><button class="dbtn" id="clearNo">Cancelar</button></div></div></div>
@@ -252,6 +393,7 @@ const S={cols:[],col:null,refs:[],tab:'deck',f:{tipo:'',plat:'',prenda:'',text:'
 /* ---------- vistas y rutas ---------- */
 function go(hash){if(location.hash!=='#'+hash)history.pushState(null,'','#'+hash);route()}
 function route(){const h=location.hash.slice(1);
+ if(h.startsWith('voto=')){openVoto(h.slice(5));return}
  if(h.startsWith('t-')){const id=h.slice(2);if(S.col?.id!==id){const c=S.cols.find(c=>c.id===id);if(c)openBoard(c);else if(!S.cols.length)return}showBoard()}
  else if(h.startsWith('r-')){const id=h.slice(2);if(S.refs.some(r=>r.id===id)){showBoard();openViewer(id,false)}}
  else showHome()}
@@ -282,16 +424,16 @@ function newBoardForm(){if($('.newform'))return;const c=BLOB[S.cols.length%BLOB.
 function syncColor(ci,ti){ci.oninput=()=>{ti.value=ci.value.toUpperCase()};ti.oninput=()=>{let v=ti.value.trim();if(!v.startsWith('#'))v='#'+v;if(/^#[0-9a-f]{3}$/i.test(v))v='#'+v.slice(1).split('').map(x=>x+x).join('');if(hexOk(v))ci.value=v}}
 
 /* ---------- tablero ---------- */
-function openBoard(c){S.col=c;S.sel.clear();S.refs=c.refs||(c.refs=[]);c.n=S.refs.length;renderBoard()}
+function openBoard(c){if(S.col!==c){M.mesa=null;M.par=null;M.creating=false}S.col=c;S.sel.clear();S.refs=c.refs||(c.refs=[]);c.n=S.refs.length;renderBoard()}
 function visible(){const f=S.f;return S.refs.filter(r=>(!f.tipo||r.tipo===f.tipo)&&(!f.plat||r.plataforma===f.plat)&&(!f.prenda||String(r.prendas||'').split(',').map(s=>s.trim()).includes(f.prenda))&&(!f.sel||S.sel.has(r.id))&&(!f.text||[r.titulo,r.autoria,r.prendas,r.destacados,r.codigo].join(' ').toLowerCase().includes(f.text)))}
 function renderBoard(){const c=S.col;if(!c)return;
  $('#cName').textContent=c.nombre;const au=new Set(S.refs.map(r=>r.autoria).filter(Boolean)).size,al=S.refs.filter(isAlert).length;
  $('#cMeta').innerHTML=`<span>${esc(c.temporada||'Colección')}</span><span><b>${S.refs.length}</b> referentes</span><span><b>${au}</b> autorías</span><span><b>${al}</b> para rastreo en el CP2</span>${S.sel.size?`<button id="selF">Selección para el cotejo (${S.sel.size})</button>`:''}<button id="cpTab">Copiar tabla</button>`;
  $('#count').textContent='';
- $('#tDeck').setAttribute('aria-selected',S.tab==='deck');$('#tArch').setAttribute('aria-selected',S.tab==='arch');
+ $('#tDeck').setAttribute('aria-selected',S.tab==='deck');$('#tArch').setAttribute('aria-selected',S.tab==='arch');$('#tMesa').setAttribute('aria-selected',S.tab==='mesa');$('#mesa').classList.toggle('hide',S.tab!=='mesa');
  $('#deck').classList.toggle('hide',S.tab!=='deck');$('#arch').classList.toggle('hide',S.tab!=='arch');$('#index').classList.toggle('hide',S.tab!=='deck'||!S.refs.length);
- if(S.tab==='deck')renderDeck();else renderArch()}
-$('#tDeck').onclick=()=>{S.tab='deck';renderBoard()};$('#tArch').onclick=()=>{S.tab='arch';renderBoard()};
+ if(S.tab==='deck')renderDeck();else if(S.tab==='mesa')renderMesa();else renderArch()}
+$('#tDeck').onclick=()=>{S.tab='deck';renderBoard()};$('#tMesa').onclick=()=>{S.tab='mesa';renderBoard()};$('#tArch').onclick=()=>{S.tab='arch';renderBoard()};
 $('#cMeta').addEventListener('click',async e=>{if(e.target.id==='selF'){S.f.sel=true;S.tab='arch';renderBoard()}
  if(e.target.id==='cpTab'){const head=['Código','Fecha','Referente','Fuente','Enlace','Autoría','Tipo','Qué se toma','Criterios','Prenda(s)','Colores','Destacados'];
   const rows=S.refs.map(r=>[r.codigo,fdate(r.fecha),r.titulo,r.plataforma,r.enlace,r.autoria,r.tipo,(r.toma||[]).join(', '),(r.criterios||[]).join(', '),r.prendas,pal(r).map(p=>p.hex+(p.nombre?' '+p.nombre:'')).join(', '),r.destacados].map(v=>String(v||'').replace(/[\t\n]/g,' ')).join('\t'));
@@ -333,7 +475,7 @@ function renderArch(){const f=S.f,uniq=k=>[...new Set(S.refs.flatMap(r=>k==='pre
  const list=visible();
  $('#cells').innerHTML=!S.refs.length?emptyBoard():!list.length?'<p class="empty">Nada con estos filtros.</p>':list.map((r,i)=>`<article class="cell" data-id="${esc(r.id)}" tabindex="0"><span class="halo" aria-hidden="true" style="${haloVars(r,i)}"><i></i></span><div class="pic" style="${cardVars(r)};background:var(--bg);color:var(--fg)">${safeImg((r.fotos||[])[0])?`<img src="${esc(safeImg(r.fotos[0]))}" alt="" loading="lazy">`:`<div class="ty">${esc(r.codigo)}</div>`}<span class="flag" style="background:${tone(r).bg};color:${tone(r).fg};${safeImg((r.fotos||[])[0])?'':'border:1px solid currentColor'}">${esc(r.tipo)}</span></div>
   <div class="cname"><b>${esc(r.titulo||'Sin título')}</b><span>${esc(r.codigo)}</span></div><div class="csub">${esc(r.autoria||'Autoría sin identificar')}</div>
-  <div class="pills">${[r.plataforma,...(r.criterios||[]).slice(0,2),r.prendas].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join('')}</div></article>`).join('')}
+  <div class="pills">${[mesaPill(r),r.plataforma,...(r.criterios||[]).slice(0,2),r.prendas].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join('')}</div></article>`).join('')}
 $('#filt').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.f){S.f[b.dataset.f]=S.f[b.dataset.f]===b.dataset.v?'':b.dataset.v;renderArch()}
  if(b.hasAttribute('data-fsel')){S.f.sel=!S.f.sel;renderArch()}
@@ -354,7 +496,7 @@ function slide(r){const fotos=(r.fotos||[]).map(safeImg).filter(Boolean),link=sa
  ${row('Fecha de búsqueda',esc(fdate(r.fecha)))}${row('Fuente',esc(r.plataforma||''))}${row('Enlace',link?`<a href="${esc(link)}" target="_blank" rel="noopener">${esc(link)}</a>`:'')}
  ${row('Búsqueda usada',esc(r.busqueda||''))}${row('Qué se toma',esc((r.toma||[]).join(', ')))}${row('Criterios COTEJO',esc((r.criterios||[]).join(', ')))}
  ${row('Prenda(s)',esc(r.prendas||''))}${row('Colores',pal(r).length?`<div class="sws" style="--fg:var(--ink);margin:0">${swatches(r)}</div>`:'')}
- ${row('Aspectos destacados',esc(r.destacados||''))}${row('Notas',esc(r.notas||''))}
+ ${row('Aspectos destacados',esc(r.destacados||''))}${row('Notas',esc(r.notas||''))}${row('Mesa de Cotejo',mesaRow(r))}
  <div class="acts"><button data-sel="${esc(r.id)}" aria-pressed="${S.sel.has(r.id)}">${S.sel.has(r.id)?'En la selección':'+ Selección'}</button><button data-v="copy">Copiar ficha</button><button data-v="edit">Editar</button><button class="warn" data-v="del">Eliminar</button></div>
  <div class="confirm"><span>¿Eliminar ${esc(r.codigo)}? No se puede deshacer.</span><button class="dbtn" data-v="delok" style="color:var(--rd)">Eliminar</button><button class="dbtn" data-v="delno">Cancelar</button></div></div></section>`}
 function openViewer(id,push=true){const i=S.refs.findIndex(r=>r.id===id);if(i<0)return;const v=$('#viewer');
@@ -452,8 +594,8 @@ function syncCols(){S.cols=STORE.colecciones;S.cols.forEach(c=>{c.refs=c.refs||[
 async function putCol(c){const col={...c,id:uid('t'),refs:[]};STORE.colecciones.push(col);syncCols();persist();return col.id}
 async function putRef(id,rec){const a=S.col.refs;if(id)a[a.findIndex(x=>x.id===id)]={...rec,id};else{id=uid('r');a.push({...rec,id})}S.refs=a;S.col.n=a.length;persist();$('#track').innerHTML='';renderBoard();return id}
 async function removeRef(r){S.sel.delete(r.id);S.col.refs=S.col.refs.filter(x=>x.id!==r.id);S.refs=S.col.refs;persist();$('#track').innerHTML='';renderBoard()}
-function exportPack(){const files=[];const slug=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\w-]+/g,'-').replace(/^-|-$/g,'').toLowerCase();
- const data={colecciones:STORE.colecciones.map(c=>({...c,n:undefined,refs:(c.refs||[]).map(r=>({...r,fotos:(r.fotos||[]).map((u,i)=>{if(!String(u).startsWith('data:'))return u;const name=`fotos/${slug(c.id)}-${slug(r.codigo)}-${i+1}-${Date.now().toString(36).slice(-4)}.jpg`;files.push({name,u});return name})}))}))};
+function exportPack(inc=true){const files=[];const slug=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\w-]+/g,'-').replace(/^-|-$/g,'').toLowerCase();
+ const data={colecciones:STORE.colecciones.map(c=>({...c,n:undefined,mesas:inc?c.mesas:undefined,refs:(c.refs||[]).map(r=>({...r,fotos:(r.fotos||[]).map((u,i)=>{if(!String(u).startsWith('data:'))return u;const name=`fotos/${slug(c.id)}-${slug(r.codigo)}-${i+1}-${Date.now().toString(36).slice(-4)}.jpg`;files.push({name,u});return name})}))}))};
  return {json:JSON.stringify(data,null,2),files,data}}
 function download(name,blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
 let pack=null;
@@ -461,7 +603,7 @@ $('#navPub').onclick=()=>{pack=exportPack();$('#fotoInfo').innerHTML=pack.files.
  $('#fotoBtns').innerHTML=pack.files.length?'<button class="go" style="border:0" id="dlFotos">Descargar fotos nuevas</button>':'';$('#pub').classList.add('on');$('#pub').setAttribute('aria-hidden','false')};
 $('#pubX').onclick=()=>{$('#pub').classList.remove('on');$('#pub').setAttribute('aria-hidden','true')};
 $('#pub').addEventListener('click',async e=>{const id=e.target.id;
- if(id==='dlJson'){download('datos.json',new Blob([pack.json],{type:'application/json'}));toast('datos.json descargado')}
+ if(id==='dlJson'){const j=$('#incMesa').checked?pack.json:exportPack(false).json;download('datos.json',new Blob([j],{type:'application/json'}));toast('datos.json descargado')}
  if(id==='dlFotos'){for(const f of pack.files){const b=await (await fetch(f.u)).blob();download(f.name.replace('fotos/',''),b);await new Promise(r=>setTimeout(r,350))}
   // la ficha pasa a apuntar al archivo, para que el borrador no siga pesando
   STORE=pack.data;syncCols();if(S.col){S.col=S.cols.find(c=>c.id===S.col.id)||null;S.refs=S.col?S.col.refs:[]}persist();toast('Fotos descargadas: súbelas a la carpeta fotos')}
@@ -472,6 +614,210 @@ async function boot(){let draft=null;try{draft=JSON.parse(localStorage.getItem(K
  if(draft&&draft.data){STORE=draft.data;dirty=true;$('#navPub').classList.remove('hide')}
  else{try{const r=await fetch('datos.json',{cache:'no-store'});if(!r.ok)throw 0;STORE=await r.json()}catch(_){STORE={colecciones:[]};toast('No se encontró datos.json: abre la página desde GitHub Pages')}}
  STORE.colecciones=STORE.colecciones||[];syncCols();route()}
+/* ---------- Mesa de Cotejo híbrida: tarjetas en la mesa, voto en el celu, cruce en pantalla ---------- */
+const CX=[['Silueta','N','¿El contorno general es reconocible como el de la otra prenda?'],['Proporciones','N','¿Las relaciones de largo, ancho y volumen son las mismas?'],['Cortes y líneas de diseño','N','¿Las costuras visibles y recortes siguen el mismo trazado?'],['Componentes','N','¿Tiene las mismas piezas (cuello, puño, bolsillo) en la misma combinación?'],['Soluciones funcionales','N','¿Resuelve un uso (cierre, ajuste, convertibilidad) de la misma forma?'],['Ornamentación','N','¿Bordados, aplicaciones o detalles están en el mismo lugar y forma?'],['Estampado y gráfica textil','N','¿El motivo es el mismo aunque esté volteado, escalado o recoloreado?'],['Coincidencias poco habituales','N','¿Hay un detalle raro, casi una “firma”, que aparece en ambas?'],['Construcción interna','S','¿Forros, entretelas y estructura interna son iguales?'],['Materialidad','S','¿Usa la misma tela o combinación de telas?'],['Color','S','¿La paleta y su distribución en la prenda son iguales?'],['Avíos y herrajes','S','¿Botones, cierres y hebillas son los mismos o muy parecidos?'],['Acabados','S','¿Bordes, bastas y terminaciones se resuelven igual?'],['Presentación y campaña','C','¿La foto, pose, escenografía o texto de venta se parecen?'],['Diseño de colección','C','¿La prenda está en una colección con el mismo concepto o nombre?'],['Documentación técnica','C','¿La ficha técnica o el nombre del modelo repiten los de la otra?']];
+const LVL={N:{n:'Núcleo',w:3,bg:'#B9D4E8',fg:'#1B1B1F'},S:{n:'Soporte',w:2,bg:'#E55F23',fg:'#FFFFFF'},C:{n:'Contexto',w:1,bg:'#1B1B1F',fg:'#F2EEE6'}};
+const WT=CX.map(c=>LVL[c[1]].w),MAXP=WT.reduce((a,b)=>a+b,0)*2;
+const SEM={G:{n:'Verde',bg:'#4E6C2F',fg:'#FFFFFF',t:'Continuar'},A:{n:'Amarillo',bg:'#EFAD53',fg:'#1B1B1F',t:'Revisar en la Mesa'},R:{n:'Rojo',bg:'#B3372B',fg:'#FFFFFF',t:'Revisión obligatoria'}};
+const RUTAS={c:'Continuar',m:'Modificar',k:'Colaborar',l:'Licenciar',d:'Descartar'};
+const ROLES={E:'Diseñadora emergente',A:'Abogada PI',D:'Docente o crítica',C:'Consumidora',R:'Comunidad artesanal',O:'Otro rol'};
+const DIST={C:'Común',T:'Tendencia',D:'Distintivo'};
+const idxOf=v=>Math.round(v.c.split('').reduce((s,x,i)=>s+(v.d[i]==='D'?WT[i]*(+x||0):0),0)/MAXP*100);
+const vetoOf=v=>v.c.split('').some((x,i)=>CX[i][1]==='N'&&x==='2'&&v.d[i]==='D')||v.c[7]==='2';
+const semOf=(p,veto)=>veto||p>50?'R':p>=20?'A':'G';
+const median=a=>{if(!a.length)return 0;const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:Math.round((s[m-1]+s[m])/2)};
+const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const b64d=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
+const semVars=k=>`--bg:${SEM[k].bg};--fg:${SEM[k].fg}`;
+const lvVars=l=>`--lv:${LVL[l].bg};--lf:${LVL[l].fg}`;
+const LIBS={qr:'lib/qrcode.js',scan:'lib/jsQR.js'},libP={};
+function lib(k){return libP[k]||(libP[k]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=LIBS[k];s.onload=ok;s.onerror=()=>{libP[k]=null;no(new Error('lib'))};document.head.appendChild(s)}))}
+async function qrSvg(text){await lib('qr');const q=qrcode(0,'M');q.addData(text,'Byte');q.make();const n=q.getModuleCount();let p='';
+ for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))p+=`M${c+3} ${r+3}h1v1h-1z`;
+ return `<svg viewBox="0 0 ${n+6} ${n+6}" role="img" aria-label="Código QR" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${p}" fill="#1B1B1F"/></svg>`}
+async function fillQr(el,text){if(!el)return;try{el.innerHTML=await qrSvg(text)}catch(_){el.textContent='No se pudo dibujar el QR. Comparte el enlace.'}}
+
+/* ===== lado de la facilitadora ===== */
+const M={mesa:null,par:null,reveal:new Set(),creating:false};
+const mesas=()=>S.col?(S.col.mesas||(S.col.mesas=[])):[];
+const curMesa=()=>mesas().find(m=>m.id===M.mesa)||null;
+const curPar=()=>{const m=curMesa();return m?(m.pares.find(p=>p.id===M.par)||m.pares[0]):null};
+const refById=id=>S.refs.find(r=>r.id===id);
+const joinUrl=m=>location.origin+location.pathname+'#voto='+b64e({m:m.id,n:m.nombre,p:m.pares.map(p=>[p.id,p.etiqueta,p.calib?1:0])});
+function stats(p){const vs=(p.votos||[]).filter(v=>/^[012]{16}$/.test(v.c));const per=vs.map(v=>{const i=idxOf(v),vt=vetoOf(v);return {v,i,vt,s:semOf(i,vt)}});
+ const med=median(per.map(x=>x.i)),nv=per.filter(x=>x.vt).length,mveto=per.length>0&&nv>=Math.ceil(per.length/2),ms=semOf(med,mveto);
+ const crit=CX.map((c,k)=>{const cs=vs.map(v=>+v.c[k]),ds=vs.map(v=>v.d[k]).filter(d=>d!=='-');const cnt={C:0,T:0,D:0};ds.forEach(d=>cnt[d]=(cnt[d]||0)+1);
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0];const rng=cs.length?Math.max(...cs)-Math.min(...cs):0;
+  const split=ds.length>=2&&cnt.D>0&&(cnt.C+cnt.T)>0&&Math.abs(cnt.D-(cnt.C+cnt.T))<=1;
+  return {k,cs,ds:vs.map(v=>v.d[k]),med:median(cs),dist:top&&top[1]?top[0]:'',rng,dis:rng>=2||split,why:rng>=2?'Coincidencia: de 0 a 2':split?'Distintividad dividida':''}});
+ const rutas={};vs.forEach(v=>{if(v.r)rutas[v.r]=(rutas[v.r]||0)+1});
+ const agree=per.filter(x=>x.s===ms).length;
+ return {per,med,nv,mveto,ms,crit,rutas,agree,n:per.length,lo:per.length?Math.min(...per.map(x=>x.i)):0,hi:per.length?Math.max(...per.map(x=>x.i)):0}}
+
+function renderMesa(){const box=$('#mesa');if(!S.col)return;const ms=mesas();
+ if(!M.mesa&&ms.length)M.mesa=ms[ms.length-1].id;
+ if(M.creating||!ms.length){box.innerHTML=mesaIntro(!ms.length);bindMesaForm();return}
+ const m=curMesa();if(!m){M.mesa=ms[0].id;return renderMesa()}
+ const p=curPar();M.par=p?.id;
+ box.innerHTML=`<div class="mhead"><h2>${esc(m.nombre)}</h2>${ms.length>1?ms.map(x=>`<button class="tg" data-mm="${esc(x.id)}" aria-pressed="${x.id===m.id}">${esc(x.nombre)}</button>`).join(''):''}<button class="tg" data-mnew>+ Nueva Mesa</button><button class="tg" data-acta>Copiar acta</button></div>
+ <div class="mgrid"><aside class="ingreso"><h3>Votar desde el celu</h3><p>Escanea con la cámara. Abre la boleta de esta Mesa; el voto no viaja a internet, vuelve aquí como un QR.</p>
+  <div class="qr" id="joinQr">Dibujando QR…</div>
+  <button data-proj>Proyectar QR de ingreso</button><button data-share>Compartir enlace de la boleta</button>
+  <button class="go" data-scan>Recibir votos con la cámara</button>
+  <details><summary>Pegar códigos de voto</summary><textarea id="pasteV" placeholder="CTJ1|… un código por línea (los que lleguen por WhatsApp)"></textarea><button data-paste style="margin-top:8px">Agregar votos pegados</button></details>
+  <p style="font-size:13px">${esc(fdate(m.fecha))} · ${m.pares.length} pares · ${m.pares.reduce((a,x)=>a+(x.votos||[]).length,0)} votos recibidos</p></aside>
+  <section><div class="ptabs">${m.pares.map(x=>`<button class="tg" data-par="${esc(x.id)}" aria-pressed="${x.id===p.id}">${esc(x.etiqueta)} · ${(x.votos||[]).length}${x.veredicto?' ●':''}</button>`).join('')}</div><div id="cruce">${cruce(m,p)}</div></section></div>`;
+ fillQr($('#joinQr'),joinUrl(m))}
+
+function mesaIntro(first){const opts=S.refs.slice().sort((a,b)=>(isAlert(b)-isAlert(a))||String(a.codigo).localeCompare(b.codigo));
+ const pick=S.sel.size?opts.filter(r=>S.sel.has(r.id)):opts.filter(isAlert).slice(0,3);
+ const row=(i,lab,ref,calib)=>`<div class="prow2" data-row><div><label>Par</label><input name="et" value="${esc(lab)}" required></div><div><label>Referente de la bitácora (no lo ven las panelistas)</label><select name="ref"><option value="">${calib?'Calibración: sin referente':'Elegir referente'}</option>${opts.map(r=>`<option value="${esc(r.id)}" ${r.id===ref?'selected':''}>${esc(r.codigo+' · '+(r.titulo||'').slice(0,48)+' · '+r.tipo)}</option>`).join('')}</select></div><div><label>Prenda propia que se compara</label><input name="pz" placeholder="${calib?'Par de ejemplo ya resuelto':'Abrigo Andes'}" value="${calib?'Par de ejemplo ya resuelto':''}"></div><button type="button" data-rmrow aria-label="Quitar par">×</button><input type="hidden" name="cal" value="${calib?1:0}"></div>`;
+ return `<div class="mintro"><div><h2>Mesa de Cotejo</h2>
+ <p>La Mesa cruza lo análogo y lo digital. La conversación ocurre con las tarjetas sobre la mesa; el voto, en silencio y desde el celu; el cruce lo hace esta página y lo proyecta para volver a conversar.</p>
+ <p style="color:var(--mut)">Los votos no se suben a ningún servidor: cada celular entrega su voto como un QR que esta pantalla escanea. Las panelistas no ven qué referente o marca hay detrás de cada par.</p>
+ <div class="flow"><div style="--bg:var(--bl);--fg:#1B1B1F"><b>Análogo</b><span>Ronda de tarjetas en voz alta, frente a las prendas A y B. Se describe, no se puntúa.</span><strong>01 Tarjetas</strong></div>
+ <div style="--bg:var(--am);--fg:#1B1B1F"><b>Celu</b><span>Cada panelista vota los 16 criterios en silencio y entrega su QR.</span><strong>02 Voto</strong></div>
+ <div style="--bg:var(--or);--fg:#fff"><b>Pantalla</b><span>La web calcula el semáforo de la Mesa y señala las tarjetas sin acuerdo.</span><strong>03 Cruce</strong></div>
+ <div style="--bg:var(--ink);--fg:var(--paper)"><b>Análogo</b><span>Esas tarjetas vuelven al centro. Hablan primero las emergentes. Se decide el veredicto.</span><strong>04 Vuelta</strong></div></div></div>
+ <form class="mform" id="mf"><h3>${first?'Preparar la primera Mesa':'Nueva Mesa'}</h3>
+ <div class="two"><div class="ln"><label for="mfn">Nombre</label><input id="mfn" required value="Mesa ${mesas().length+1} · ${esc(S.col.nombre)}"></div><div class="ln"><label for="mfd">Fecha</label><input type="date" id="mfd" value="${today()}"></div></div>
+ <p class="sub" style="margin:0">Pares a cotejar. Parten con un par de calibración y los referentes ${S.sel.size?'de tu selección':'AI y CT del tablero'}.</p>
+ <div id="mrows">${row(0,'Par 0 · calibración','',1)}${(pick.length?pick:[null]).map((r,i)=>row(i+1,'Par '+(i+1),r?.id||'',0)).join('')}</div>
+ <div class="cta" style="margin-top:10px"><button type="button" class="dbtn" data-addrow>+ Agregar par</button></div>
+ <div class="save">${first?'':'<button type="button" class="dbtn" data-mcancel>Cancelar</button>'}<button class="go" style="border:0">Crear Mesa</button></div></form></div>`}
+function bindMesaForm(){const f=$('#mf');if(!f)return;
+ f.addEventListener('click',e=>{if(e.target.closest('[data-rmrow]')){const rows=f.querySelectorAll('[data-row]');if(rows.length>1)e.target.closest('[data-row]').remove()}
+  if(e.target.closest('[data-addrow]')){const rows=f.querySelectorAll('[data-row]');const n=rows.length;const tmp=document.createElement('div');tmp.innerHTML=rows[rows.length-1].outerHTML;const r=tmp.firstElementChild;r.querySelector('[name=et]').value='Par '+n;r.querySelector('[name=pz]').value='';r.querySelector('[name=ref]').value='';r.querySelector('[name=cal]').value=0;$('#mrows').appendChild(r)}
+  if(e.target.closest('[data-mcancel]')){M.creating=false;renderMesa()}});
+ f.onsubmit=e=>{e.preventDefault();const pares=[...f.querySelectorAll('[data-row]')].map(r=>({id:uid('p'),etiqueta:r.querySelector('[name=et]').value.trim()||'Par',ref:r.querySelector('[name=ref]').value,pieza:r.querySelector('[name=pz]').value.trim(),calib:r.querySelector('[name=cal]').value==='1',votos:[]}));
+  const m={id:uid('m'),nombre:$('#mfn').value.trim()||'Mesa',fecha:$('#mfd').value||today(),pares,creada:Date.now()};
+  mesas().push(m);M.mesa=m.id;M.par=pares.find(p=>!p.calib)?.id||pares[0].id;M.creating=false;persist();renderMesa();toast('Mesa creada. Proyecta el QR para que las panelistas entren.')}}
+
+function cruce(m,p){if(!p)return '';const st=stats(p),r=refById(p.ref),rev=M.reveal.has(p.id),sk=SEM[st.ms];
+ const who=`<div class="who"><span>${esc(p.etiqueta)} · Prenda A ${p.calib?'(calibración)':''} vs. Prenda B</span>${p.calib?'':r?(rev?`<span>Prenda B: <b>${esc(r.codigo)}</b> ${esc(r.titulo||'')} · ${esc(r.autoria||'')} · <button data-unrev>Ocultar</button></span>`:`<button data-rev>Revelar referente</button>`):'<span>Sin referente asociado</span>'}</div>`;
+ if(!st.n)return `<div class="sema" style="${semVars('A')};--bg:var(--paper2);--fg:var(--ink)">${who}<strong>—</strong><div><h3>Esperando votos</h3><p>Cuando termine la ronda de tarjetas, pide que voten desde el celu y escanea cada QR.</p></div></div>
+ <div class="msec"><div class="mwait">Las tarjetas se leen en voz alta, en orden del 1 al 16, frente a las prendas A y B.<small>Regla de la ronda: se describe lo que se ve, no se dice el puntaje. Así el voto en el celu sigue siendo individual.</small></div></div>${verdForm(p,st)}`;
+ const back=st.crit.filter(c=>c.dis).sort((a,b)=>(WT[b.k]-WT[a.k])||(b.rng-a.rng));
+ const cols=st.per;
+ return `<div class="sema" style="${semVars(st.ms)}">${who}<strong>${st.med}<small>%</small></strong><div><h3>${sk.n} · ${esc(sk.t)}</h3><p>Índice de la Mesa: mediana de ${st.n} voto${st.n>1?'s':''} (rango ${st.lo}–${st.hi}%). ${st.nv?`${st.nv} de ${st.n} con veto${st.mveto?': por mayoría, rojo automático.':'.'}`:'Sin vetos.'} ${st.agree}/${st.n} coinciden con este semáforo.</p></div></div>
+ <div class="msec"><h4><i>Stickers</i>Semáforo de cada panelista</h4><p>Lo mismo que los stickers del mural, pero anónimo. Pega en el mural el sticker del color de la Mesa.</p><div class="stk">${cols.map(x=>`<div><span class="${x.vt?'vt':''}" style="${semVars(x.s)}">${x.i}%</span>${esc(x.v.rol||'—')}</div>`).join('')}</div></div>
+ <div class="msec"><h4><i>Vuelta a la mesa</i>Tarjetas sin acuerdo</h4><p>${back.length?'Saquen estas tarjetas del mazo y pónganlas al centro. Se conversan en este orden: núcleo primero. Hablan primero las diseñadoras emergentes.':'No hay tarjetas con 2 puntos de diferencia ni distintividad dividida. Pueden pasar directo al veredicto.'}</p>
+  <div class="back">${back.map((c,i)=>`<div class="tcard" style="${lvVars(CX[c.k][1])};--i:${i}"><i><span>N.º ${String(c.k+1).padStart(2,'0')}</span><span>${LVL[CX[c.k][1]].n} ×${WT[c.k]}</span></i><b>${c.k+1}</b><span>${esc(CX[c.k][0])}</span><small>${esc(c.why)}</small></div>`).join('')}</div></div>
+ <div class="msec"><h4><i>Cruce</i>Matriz de la Mesa</h4><p>Cada columna es un voto. El número es la coincidencia; el anillo marca que esa panelista lo consideró distintivo (solo eso suma al índice).</p>
+  <div class="mxw"><table class="mx"><thead><tr><th style="text-align:left">Criterio</th>${cols.map((x,i)=>`<th title="${esc(ROLES[x.v.rol]||'')}">${esc(x.v.rol||'P'+(i+1))}</th>`).join('')}<th>Mediana</th><th>Distint.</th><th></th></tr></thead><tbody>
+  ${st.crit.map(c=>`<tr class="${c.dis?'dis':''}"><td class="n" style="${lvVars(CX[c.k][1])}"><i></i>${c.k+1}. ${esc(CX[c.k][0])}</td>${cols.map(x=>{const v=x.v.c[c.k],d=x.v.d[c.k];return `<td><span class="v v${v} ${d==='D'?'vD':''}" title="${esc(DIST[d]||'')}">${v}</span></td>`}).join('')}<td><b>${c.med}</b></td><td>${esc(DIST[c.dist]||'—')}</td><td>${c.dis?'<span class="chip">a la mesa</span>':''}</td></tr>`).join('')}</tbody></table></div>
+  <div class="mleg"><span><span class="v v0" style="border:1px solid var(--rule)">0</span>no</span><span><span class="v" style="background:#EFAD53">1</span>parcial</span><span><span class="v" style="background:#E55F23;color:#fff">2</span>alta</span><span>◯ anillo = distintivo</span>${Object.entries(LVL).map(([k,l])=>`<span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${l.bg};margin-right:6px"></i>${l.n} ×${l.w}</span>`).join('')}</div></div>
+ <div class="msec"><h4><i>Rutas</i>Qué haría cada panelista</h4><div class="rbars">${Object.entries(RUTAS).map(([k,n])=>`<div><span>${n}</span><em style="width:${st.n?Math.round((st.rutas[k]||0)/st.n*100):0}%"></em><b>${st.rutas[k]||0}</b></div>`).join('')}</div>
+  ${p.votos.some(v=>v.w)?`<div class="quotes" style="margin-top:18px">${p.votos.filter(v=>v.w).map(v=>`<p>${esc(v.w)}<small>${esc(ROLES[v.rol]||'Panelista')} · ${esc(RUTAS[v.r]||'')}</small></p>`).join('')}</div>`:''}</div>
+ <div class="msec"><h4><i>Votos</i>Recibidos</h4><div class="vlist">${p.votos.map(v=>`<span>${esc(v.code)} · ${esc(v.rol||'—')}<button data-rmv="${esc(v.code)}" aria-label="Quitar voto ${esc(v.code)}">×</button></span>`).join('')}</div></div>
+ ${verdForm(p,st)}`}
+function verdForm(p,st){const v=p.veredicto||{};const sug=st.n?st.ms:'';const top=Object.entries(st.rutas).sort((a,b)=>b[1]-a[1])[0]?.[0]||'';
+ return `<div class="msec"><form class="verd" id="vf"><h4 style="font:400 26px/1.1 var(--serif);margin:0">Veredicto de la Mesa${p.calib?' · calibración':''}</h4>
+ <p class="sub" style="margin:0">Se decide después de la vuelta a la mesa. ${sug?`La web sugiere <b>${SEM[sug].n}</b>${top?` y la ruta más votada es <b>${RUTAS[top]}</b>`:''}; la Mesa puede decidir otra cosa y dejarlo explicado.`:''}</p>
+ <div class="semopts">${Object.entries(SEM).map(([k,s])=>`<label style="${semVars(k)}"><input type="radio" name="vc" value="${k}" ${(v.color||sug)===k?'checked':''} required>${s.n}</label>`).join('')}</div>
+ <div class="toggles">${Object.entries(RUTAS).map(([k,n])=>`<label><input type="radio" name="vr" value="${k}" ${(v.ruta||top)===k?'checked':''}>${n}</label>`).join('')}</div>
+ <div class="ln"><label for="vn">Por qué (queda en el acta y en la ficha del referente)</label><textarea id="vn" name="vn">${esc(v.nota||'')}</textarea></div>
+ <div class="cta"><button class="go" style="border:0">${p.veredicto?'Actualizar veredicto':'Guardar veredicto'}</button>${p.veredicto?`<span style="color:var(--mut);font-size:14px;align-self:center">Guardado el ${esc(fdate(v.fecha))}</span>`:''}</div></form></div>`}
+
+function takeVote(txt){const a=String(txt||'').trim().split('|');if(a[0]!=='CTJ1'||a.length<9)return {ok:false,msg:'Ese QR no es un voto COTEJO'};
+ const [,mid,pid,code,rol,c,d,r,w]=a;if(!/^[012]{16}$/.test(c)||!/^[-CTD]{16}$/.test(d))return {ok:false,msg:'Voto incompleto'};
+ let m=null,col=null;for(const cc of S.cols){const f=(cc.mesas||[]).find(x=>x.id===mid);if(f){m=f;col=cc;break}}
+ if(!m)return {ok:false,msg:'Ese voto es de otra Mesa'};const p=m.pares.find(x=>x.id===pid);if(!p)return {ok:false,msg:'Par desconocido'};
+ let why='';try{why=decodeURIComponent(w||'').slice(0,200)}catch(_){}
+ const vote={code:String(code).slice(0,8),rol:ROLES[rol]?rol:'',c,d,r:RUTAS[r]?r:'',w:why,t:Date.now()};
+ p.votos=p.votos||[];const i=p.votos.findIndex(v=>v.code===vote.code);const upd=i>=0;if(upd)p.votos[i]=vote;else p.votos.push(vote);
+ persist();if(S.col===col&&S.tab==='mesa'){M.mesa=m.id;M.par=p.id;renderMesa()}
+ return {ok:true,msg:`${upd?'Voto actualizado':'Voto recibido'}: ${vote.code} · ${p.etiqueta} (${p.votos.length})`}}
+function beep(ok){try{const A=beep.a||(beep.a=new (window.AudioContext||window.webkitAudioContext)());const o=A.createOscillator(),g=A.createGain();o.frequency.value=ok?880:220;g.gain.setValueAtTime(.12,A.currentTime);g.gain.exponentialRampToValueAtTime(.001,A.currentTime+.25);o.connect(g).connect(A.destination);o.start();o.stop(A.currentTime+.25)}catch(_){}}
+let scanStop=null;
+async function startScan(){const o=$('#scan');o.classList.add('on');$('#scanMsg').textContent='Abriendo la cámara…';$('#scanLog').innerHTML='';
+ let stream;try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}},audio:false})}catch(_){$('#scanMsg').textContent='No se pudo abrir la cámara. Cierra y usa “Pegar códigos de voto”.';return}
+ const vid=$('#scanV');vid.srcObject=stream;vid.classList.toggle('back',/environment|back/i.test(stream.getVideoTracks()[0]?.getSettings?.().facingMode||''));try{await vid.play()}catch(_){}
+ let det=null;if('BarcodeDetector' in window){try{if((await BarcodeDetector.getSupportedFormats()).includes('qr_code'))det=new BarcodeDetector({formats:['qr_code']})}catch(_){}}
+ if(!det){try{await lib('scan')}catch(_){$('#scanMsg').textContent='No se pudo cargar el lector. Usa “Pegar códigos de voto”.';}}
+ $('#scanMsg').textContent='Pide a cada panelista que acerque su QR a la cámara.';
+ const cv=document.createElement('canvas'),cx=cv.getContext('2d',{willReadFrequently:true});let on=true,last='',lastT=0,busy=false;
+ const tick=async()=>{if(!on)return;if(!busy&&vid.readyState>=2){busy=true;let txt=null;
+   try{if(det){const r=await det.detect(vid);txt=r[0]?.rawValue||null}else if(window.jsQR){const w=vid.videoWidth,h=vid.videoHeight,k=Math.min(1,640/Math.max(w,h));cv.width=Math.round(w*k);cv.height=Math.round(h*k);cx.drawImage(vid,0,0,cv.width,cv.height);const r=jsQR(cx.getImageData(0,0,cv.width,cv.height).data,cv.width,cv.height,{inversionAttempts:'dontInvert'});txt=r?.data||null}}catch(_){}
+   if(txt&&(txt!==last||Date.now()-lastT>5000)){last=txt;lastT=Date.now();const res=takeVote(txt);beep(res.ok);$('#scanMsg').textContent=res.msg;
+    if(res.ok){$('#scanLog').insertAdjacentHTML('afterbegin',`<span>${esc(res.msg.split(': ')[1]||res.msg)}</span>`);const b=$('.scanbox');b.classList.add('ok');setTimeout(()=>b.classList.remove('ok'),700)}}
+   busy=false}
+  setTimeout(()=>requestAnimationFrame(tick),120)};tick();
+ scanStop=()=>{on=false;stream.getTracks().forEach(t=>t.stop());vid.srcObject=null}}
+function stopScan(){if(scanStop)scanStop();scanStop=null;$('#scan').classList.remove('on')}
+const actaText=m=>[`${m.nombre} · ${fdate(m.fecha)} · ${S.col.nombre}`,''].concat(m.pares.map(p=>{const st=stats(p),r=refById(p.ref),v=p.veredicto;const back=st.crit.filter(c=>c.dis).map(c=>(c.k+1)+'. '+CX[c.k][0]);
+ return [`${p.etiqueta}${p.calib?' (calibración)':''}: ${p.pieza||'Prenda propia'} vs. ${r?r.codigo+' '+(r.titulo||'')+' · '+(r.autoria||''):'—'}`,`Votos: ${st.n} · Índice (mediana): ${st.n?st.med+'%':'—'} · Semáforo sugerido: ${st.n?SEM[st.ms].n:'—'} · Vetos: ${st.nv} · Acuerdo: ${st.agree}/${st.n}`,`Tarjetas sin acuerdo: ${back.join(', ')||'ninguna'}`,`Rutas votadas: ${Object.entries(st.rutas).map(([k,n])=>RUTAS[k]+' '+n).join(', ')||'—'}`,`Veredicto: ${v?SEM[v.color].n+' · '+(RUTAS[v.ruta]||'sin ruta')+(v.nota?' · '+v.nota:''):'pendiente'}`,''].join('\n')})).join('\n');
+$('#mesa').addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;const m=curMesa(),p=curPar();
+ if(t.dataset.mm){M.mesa=t.dataset.mm;M.par=null;renderMesa()}
+ if(t.hasAttribute('data-mnew')){M.creating=true;renderMesa()}
+ if(t.dataset.par){M.par=t.dataset.par;renderMesa()}
+ if(t.hasAttribute('data-rev')){M.reveal.add(p.id);$('#cruce').innerHTML=cruce(m,p)}
+ if(t.hasAttribute('data-unrev')){M.reveal.delete(p.id);$('#cruce').innerHTML=cruce(m,p)}
+ if(t.dataset.rmv){p.votos=p.votos.filter(v=>v.code!==t.dataset.rmv);persist();renderMesa();toast('Voto quitado')}
+ if(t.hasAttribute('data-proj')){$('#projT').textContent=m.nombre;$('#proj').classList.add('on');fillQr($('#projQr'),joinUrl(m))}
+ if(t.hasAttribute('data-share')){const u=joinUrl(m);try{if(navigator.share)await navigator.share({title:m.nombre,text:'Boleta de la Mesa de Cotejo',url:u});else{await navigator.clipboard.writeText(u);toast('Enlace copiado: compártelo en el grupo de la Mesa')}}catch(_){}}
+ if(t.hasAttribute('data-scan'))startScan();
+ if(t.hasAttribute('data-paste')){const ls=$('#pasteV').value.split(/\s+/).filter(Boolean);let ok=0,bad=0;ls.forEach(l=>takeVote(l).ok?ok++:bad++);toast(`${ok} voto(s) agregados${bad?' · '+bad+' no válidos':''}`)}
+ if(t.hasAttribute('data-acta')){try{await navigator.clipboard.writeText(actaText(m));toast('Acta copiada')}catch(_){toast('No se pudo copiar')}}});
+$('#mesa').addEventListener('submit',e=>{if(e.target.id!=='vf')return;e.preventDefault();const f=e.target,p=curPar();
+ p.veredicto={color:f.vc.value,ruta:f.vr?.value||'',nota:f.vn.value.trim(),fecha:today()};persist();renderMesa();toast('Veredicto guardado en el acta y en la ficha del referente')});
+$('#projX').onclick=()=>$('#proj').classList.remove('on');$('#scanX').onclick=stopScan;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#scan').classList.contains('on'))stopScan();$('#proj').classList.remove('on')}});
+function mesaRow(r){const out=[];S.cols.forEach(c=>(c.mesas||[]).forEach(m=>m.pares.forEach(p=>{if(p.ref!==r.id)return;const v=p.veredicto;
+ out.push(v?`<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${SEM[v.color].bg};margin-right:6px"></span>${esc(m.nombre)} · ${esc(fdate(v.fecha))}: <b>${SEM[v.color].n}</b> → ${esc(RUTAS[v.ruta]||'sin ruta')}${v.nota?`<br><span style="color:var(--mut)">${esc(v.nota)}</span>`:''}`:`${esc(m.nombre)}: ${(p.votos||[]).length} votos, sin veredicto`)})));return out.join('<br>')}
+const mesaPill=r=>{let s='';S.cols.forEach(c=>(c.mesas||[]).forEach(m=>m.pares.forEach(p=>{if(p.ref===r.id&&p.veredicto)s='Mesa: '+SEM[p.veredicto.color].n})));return s};
+
+/* ===== lado de la panelista: boleta en el celu ===== */
+let V=null;
+function openVoto(raw){let cfg;try{cfg=b64d(raw);if(!cfg.m||!Array.isArray(cfg.p))throw 0}catch(_){$('#vVoto').innerHTML='<div class="voto"><h1>Boleta no válida</h1><p class="vmeta">Vuelve a escanear el QR de la Mesa.</p></div>';return}
+ const k='cotejo-voto-'+cfg.m;let st=null;try{st=JSON.parse(localStorage.getItem(k)||'null')}catch(_){}
+ if(!st)st={code:'P-'+Math.random().toString(36).slice(2,5).toUpperCase(),rol:'',v:{}};
+ V={cfg,k,st,par:(cfg.p.find(p=>!st.v[p[0]]?.sent)||cfg.p[0])[0]};
+ document.body.classList.add('votomode');['#vHome','#vBoard'].forEach(s=>$(s).classList.add('hide'));$('#vVoto').classList.remove('hide');document.title='Boleta · '+cfg.n;renderVoto()}
+const vsave=()=>{try{localStorage.setItem(V.k,JSON.stringify(V.st))}catch(_){}};
+const vcur=()=>V.st.v[V.par]||(V.st.v[V.par]={c:'................',d:'................',r:'',w:'',sent:false});
+function renderVoto(){const c=V.cfg,cur=vcur(),par=c.p.find(p=>p[0]===V.par);let last='';
+ $('#vVoto').innerHTML=`<div class="voto"><p class="vmeta" style="margin-top:6px">${esc(c.n)}</p><h1>Tu boleta</h1>
+ <p class="vmeta">Tu código anónimo es <b>${esc(V.st.code)}</b>. Nadie ve tu nombre: solo tu rol, si lo eliges.</p>
+ <div class="vroles">${Object.entries(ROLES).map(([k,n])=>`<button class="tg" data-rol="${k}" aria-pressed="${V.st.rol===k}">${esc(n)}</button>`).join('')}</div>
+ <div class="vpars">${c.p.map(p=>`<button class="tg ${V.st.v[p[0]]?.sent?'sent':''}" data-vpar="${esc(p[0])}" aria-pressed="${p[0]===V.par}">${esc(p[1])}</button>`).join('')}</div>
+ <div class="vcard"><b>${esc(par[1])}${par[2]?' · calibración':''}.</b> Vota después de la ronda de tarjetas, en silencio. Compara la <b>Prenda A</b> con la <b>Prenda B</b> criterio por criterio: cuánto coinciden y, si coinciden, si eso es común, tendencia o distintivo.</div>
+ ${CX.map((x,i)=>{const band=x[1]!==last?`<div class="band" style="${lvVars(x[1])}"><span>${LVL[x[1]].n}</span><span>peso ×${LVL[x[1]].w}</span></div>`:'';last=x[1];const cv=cur.c[i],dv=cur.d[i];
+  return band+`<div class="cr ${cv!=='.'&&(cv==='0'||dv!=='.')?'done':''}" id="cr${i}"><h3><span>${i+1}</span>${esc(x[0])}</h3><p>${esc(x[2])}</p>
+  <div class="seg" data-k="${i}" data-t="c">${[['0','no'],['1','parcial'],['2','alta']].map(([v,l])=>`<button data-v="${v}" aria-pressed="${cv===v}"><b>${v}</b>${l}</button>`).join('')}</div>
+  <div class="seg d" data-k="${i}" data-t="d">${Object.entries(DIST).map(([v,l])=>`<button data-v="${v}" aria-pressed="${dv===v}" ${cv==='0'||cv==='.'?'disabled':''}><b>${v}</b>${l}</button>`).join('')}</div></div>`}).join('')}
+ <div class="vend"><h2>Ruta que propones</h2><div class="toggles" id="vrut">${Object.entries(RUTAS).map(([k,n])=>`<label><input type="radio" name="vr" value="${k}" ${cur.r===k?'checked':''}>${n}</label>`).join('')}</div>
+ <div class="ln"><label for="vw">Por qué, en una frase (opcional)</label><textarea id="vw" maxlength="140">${esc(cur.w)}</textarea></div></div></div>
+ <div class="vfoot"><span class="dot" id="vdot"></span><span class="tx" id="vtx"></span><button class="go" id="vgo">Entregar voto</button></div>`;
+ vfoot()}
+function vstate(){const cur=vcur();const miss=CX.map((_,i)=>cur.c[i]==='.'||(cur.c[i]!=='0'&&cur.d[i]==='.')?i:-1).filter(i=>i>=0);return {cur,miss,done:16-miss.length}}
+function vfoot(){const {cur,miss,done}=vstate();const v={c:cur.c.replace(/\./g,'0'),d:cur.d.replace(/\./g,'-')};const i=idxOf(v),s=semOf(i,vetoOf(v));
+ const dot=$('#vdot');dot.style.cssText=done?semVars(s):'--bg:var(--paper2);--fg:var(--ink)';dot.textContent=done?i+'%':'';
+ $('#vtx').innerHTML=miss.length?`<b>${done}/16</b> criterios. Falta el ${miss.slice(0,3).map(x=>x+1).join(', ')}${miss.length>3?'…':''}`:cur.r?`Listo. Tu semáforo: <b>${SEM[s].n}</b>${vetoOf(v)?' (veto)':''}`:'Elige la ruta que propones';
+ $('#vgo').disabled=!!miss.length||!cur.r;$('#vgo').textContent=cur.sent?'Mostrar mi QR':'Entregar voto'}
+$('#vVoto').addEventListener('click',e=>{if(!V)return;const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.rol){V.st.rol=V.st.rol===b.dataset.rol?'':b.dataset.rol;vsave();document.querySelectorAll('[data-rol]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.rol===V.st.rol));Object.values(V.st.v).forEach(x=>x.sent=false);return}
+ if(b.dataset.vpar){V.par=b.dataset.vpar;renderVoto();window.scrollTo(0,0);return}
+ if(b.id==='vgo'){showMyQr();return}
+ const seg=b.closest('.seg');if(seg&&b.dataset.v){const k=+seg.dataset.k,t=seg.dataset.t,cur=vcur();const arr=cur[t].split('');arr[k]=b.dataset.v;cur[t]=arr.join('');
+  if(t==='c'&&b.dataset.v==='0'){const d=cur.d.split('');d[k]='.';cur.d=d.join('')}cur.sent=false;vsave();
+  const card=$('#cr'+k);card.querySelectorAll('.seg[data-t=c] button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===cur.c[k]));
+  card.querySelectorAll('.seg[data-t=d] button').forEach(x=>{x.setAttribute('aria-pressed',x.dataset.v===cur.d[k]);x.disabled=cur.c[k]==='0'||cur.c[k]==='.'});
+  const ok=cur.c[k]==='0'||(cur.c[k]!=='.'&&cur.d[k]!=='.');card.classList.toggle('done',ok);
+  if(ok&&(t==='d'||b.dataset.v==='0')){const nx=$('#cr'+(k+1));if(nx&&!nx.classList.contains('done'))setTimeout(()=>nx.scrollIntoView({behavior:'smooth',block:'start'}),160)}
+  document.querySelector(`[data-vpar="${V.par}"]`)?.classList.remove('sent');vfoot()}});
+$('#vVoto').addEventListener('change',e=>{if(e.target.name==='vr'){const c=vcur();c.r=e.target.value;c.sent=false;vsave();vfoot()}});
+$('#vVoto').addEventListener('input',e=>{if(e.target.id==='vw'){const c=vcur();c.w=e.target.value.slice(0,140);c.sent=false;vsave()}});
+const payload=()=>{const c=vcur();return ['CTJ1',V.cfg.m,V.par,V.st.code,V.st.rol||'-',c.c,c.d.replace(/\./g,'-'),c.r,encodeURIComponent(c.w.trim())].join('|')};
+function showMyQr(){const {miss}=vstate(),c=vcur();if(miss.length||!c.r)return;c.sent=true;vsave();const txt=payload(),par=V.cfg.p.find(p=>p[0]===V.par);
+ $('#myq').innerHTML=`<button class="x" id="myqX">Volver a la boleta</button><p class="big">${esc(par[1])} · ${esc(V.st.code)}</p><div class="qr" id="myQr">Dibujando QR…</div><h2>Muéstralo a la facilitadora</h2><p style="max-width:420px;opacity:.8;margin:0">Si cambias algo, vuelve a entregarlo: el voto nuevo reemplaza al anterior.</p>
+ <div class="row2"><button id="myqCopy">Copiar código (sin cámara)</button>${V.cfg.p.some(p=>!V.st.v[p[0]]?.sent)?'<button id="myqNext">Siguiente par →</button>':''}</div><p class="code">${esc(txt)}</p>`;
+ $('#myq').classList.add('on');fillQr($('#myQr'),txt)}
+$('#myq').addEventListener('click',async e=>{const id=e.target.id;
+ if(id==='myqX'){$('#myq').classList.remove('on');renderVoto()}
+ if(id==='myqCopy'){try{await navigator.clipboard.writeText(payload());toast('Código copiado: envíalo a la facilitadora')}catch(_){toast('No se pudo copiar')}}
+ if(id==='myqNext'){const nx=V.cfg.p.find(p=>!V.st.v[p[0]]?.sent);$('#myq').classList.remove('on');if(nx){V.par=nx[0];renderVoto();window.scrollTo(0,0)}}});
+
 window.addEventListener('resize',()=>{if(!$('#vHome').classList.contains('hide'))renderField()});
 boot();
 }
